@@ -1,0 +1,5 @@
+978-3-16-148410-0,The Great Gatsby,F. Scott Fitzgerald,Classic,1925,5,5
+978-0-7432-7356-5,To Kill a Mockingbird,Harper Lee,Fiction,1960,3,3
+978-0-452-28423-4,1984,George Orwell,Dystopian,1949,4,4
+978-0-14-028333-4,Pride and Prejudice,Jane Austen,Romance,1813,6,6
+978-0-679-74539-1,The Catcher in the Rye,J.D. Salinger,Fiction,1951,2,2
